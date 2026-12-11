@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "defaultPack": "pack_01_eight_act_fastcut",
+  "packs": [
+    {
+      "id": "pack_01_eight_act_fastcut",
+      "name": "8幕商业快剪（22s · 9:16 · 50fps · 120 BPM）",
+      "dir": "packs/pack_01_eight_act_fastcut",
+      "durationSec": 22.0,
+      "fps": 50,
+      "aspect": "9:16",
+      "bpm": 120,
+      "veoOrOmniClips": 5,
+      "bestFor": [
+        "茶饮新品双杯发布",
+        "咖啡与烘焙混搭广告",
+        "甜品与快消零食高节奏种草",
+        "无口播纯视听节奏型商业 TVC"
+      ],
+      "signatureMoves": [
+        "S1 双杯悬浮无字悬念钩子",
+        "S2 几何色块破框展示",
+        "S3-S5 三连原料高速微距轰炸",
+        "S6A/S6B 90°俯拍桌面锁死+电梯式无缝换杯",
+        "S7 三栏反向滚动+半杯拼合+动态模糊甩屏",
+        "S8 双杯居中5秒呼吸感定版KV"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "project": "chenmo-breakfast-tvc",
+  "pack": "pack_01_eight_act_fastcut",
+  "brand": "晨磨 CHENMO",
+  "brandNameCn": "晨磨早点",
+  "brandNameEn": "CHENMO",
+  "brandWhisperEn": "CHENMO · ARTISANAL DAWN BREAKFAST",
+  "skus": [
+    {
+      "id": "soymilk",
+      "name": "石磨浓醇豆浆",
+      "en": "STONE-GROUND THICK SOY MILK",
+      "tagline": "东北非转黄豆 · 清晨现磨浓香",
+      "badge": "DAWN FRESH",
+      "watermarkEn": "SOYMILK",
+      "cutout": "chenmo-breakfast-tvc/cup_soymilk_cutout.png"
+    },
+    {
+      "id": "baoyoutiao",
+      "name": "鲜肉包 × 脆油条",
+      "en": "STEAMED BAO & CRISPY YOUTIAO",
+      "tagline": "十八褶爆汁鲜包 · 现炸酥脆油条",
+      "cutout": "chenmo-breakfast-tvc/box_baoyoutiao_cutout.png"
+    }
+  ],
+  "palette": {
+    "primary": "#D98A2B",
+    "primaryLight": "#F0B254",
+    "primaryDark": "#A85D14",
+    "accent": "#B83B2A",
+    "surface": "#F7F3EA",
+    "surfaceDeep": "#EAE0CE",
+    "secondaryTag": "#5A6E4E",
+    "ink": "#1C1915",
+    "mutedInk": "#685F54"
+  },
+  "fps": 50,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSec": 22.0,
+  "totalFrames": 1100,
+  "bpm": 120,
+  "audioMood": "warm",
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "悬念钩子",
+      "startSec": 0.0,
+      "endSec": 2.0,
+      "source": "static_code",
+      "title": "",
+      "subtitle": "",
+      "note": "双主角悬浮无中文大字：左石磨浓豆浆杯 × 右鲜肉包与黄金脆油条手作礼盒，晨曦扫光"
+    },
+    {
+      "id": "S2",
+      "name": "破框展示",
+      "startSec": 2.0,
+      "endSec": 4.0,
+      "source": "static_code",
+      "title": "石磨浓醇豆浆",
+      "subtitle": "东北非转黄豆 · 清晨现磨浓香",
+      "note": "晨曦麦穗金几何色块 + 朱砂红印记破框展示 SKU 1"
+    },
+    {
+      "id": "S3",
+      "name": "原料轰炸 1 · 干态黄金大豆空中翻滚",
+      "startSec": 4.0,
+      "endSec": 6.0,
+      "source": "omni_clip_1",
+      "title": "东北黄金大豆",
+      "subtitle": "NON-GMO GOLDEN SOYBEANS"
+    },
+    {
+      "id": "S4",
+      "name": "原料轰炸 2 · 高反差丝滑浓豆浆涌浪",
+      "startSec": 6.0,
+      "endSec": 8.0,
+      "source": "omni_clip_2",
+      "title": "现磨丝滑浓豆乳",
+      "subtitle": "SILKY STONE-GROUND SOY MILK"
+    },
+    {
+      "id": "S5",
+      "name": "原料轰炸 3 · 现蒸十八褶鲜肉包热气腾腾 (i2v首帧锁形)",
+      "startSec": 8.0,
+      "endSec": 10.0,
+      "source": "omni_clip_3",
+      "title": "现蒸十八褶鲜包",
+      "subtitle": "HAND-PLEATED STEAMED BAOZI"
+    },
+    {
+      "id": "S6A",
+      "name": "换杯舞台 A · 石磨浓醇豆浆",
+      "startSec": 10.0,
+      "endSec": 12.0,
+      "source": "omni_clip_4_plus_table",
+      "title": "石磨浓醇豆浆",
+      "subtitle": "东北非转黄豆 · 清晨现磨浓香"
+    },
+    {
+      "id": "S6B",
+      "name": "换杯舞台 B · 鲜肉包 × 脆油条 (i2v首帧锁形)",
+      "startSec": 12.0,
+      "endSec": 14.0,
+      "source": "omni_clip_5_plus_table",
+      "title": "鲜肉包 × 脆油条",
+      "subtitle": "十八褶爆汁鲜包 · 现炸酥脆油条"
+    },
+    {
+      "id": "S7",
+      "name": "记忆高潮 · 三栏反向滚动 + 半杯拼合 + 甩屏",
+      "startSec": 14.0,
+      "endSec": 17.0,
+      "source": "static_code",
+      "flashWords": ["浓香", "鲜汁", "酥脆"],
+      "climaxPill": "晨起一口热乎",
+      "bottomLeftTag": "石磨浓醇豆浆",
+      "bottomRightTag": "鲜包 × 黄金脆油条"
+    },
+    {
+      "id": "S8",
+      "name": "定版 KV（双主角居中 5 秒收尾）",
+      "startSec": 17.0,
+      "endSec": 22.0,
+      "source": "static_code",
+      "headline": "晨起一口热 豆香脆满怀",
+      "subtitle": "石磨浓醇豆浆  ×  鲜肉包脆油条",
+      "footerIngredients": "东北非转黄金大豆 · 清晨石磨现煮 · 手工十八褶鲜肉包 · 现炸黄金脆油条"
+    }
+  ],
+  "omniPrompts": [
+    {
+      "id": "clip1_s3_dry_soybeans",
+      "scene": "S3",
+      "mode": "t2v",
+      "aspect": "9:16",
+      "model": "omni_1_2_flash",
+      "duration": 5,
+      "count": 1,
+      "textureClass": "固态干豆（100% 干态严禁沾水）",
+      "prompt": "Commercial 1000fps macro slow-motion food cinematography, 9:16 vertical. Warm deep roasted wood-charcoal matte studio backdrop (#2E231B) with crisp 45-degree golden dawn rim light, clean uncluttered dark top 26% reserved for typography. Plump round golden-yellow dried organic Chinese soybeans cascade and tumble 100% bone-dry together through mid-air, colliding cleanly with natural smooth matte soybean skins under real gravity. STRICTLY BONE-DRY, ZERO water, ZERO liquid, ZERO splash, ZERO bubbles, ZERO moisture, ZERO hands, ZERO cups, ZERO bowls, no text, no watermarks. Pure close-up dry ASMR foley ONLY: crisp dry soybeans tumbling and clattering together cleanly like rain on wood, strictly NO background music, NO piano, NO voices."
+    },
+    {
+      "id": "clip2_s4_soymilk_wave",
+      "scene": "S4",
+      "mode": "t2v",
+      "aspect": "9:16",
+      "model": "omni_1_2_flash",
+      "duration": 5,
+      "count": 1,
+      "textureClass": "稀液态高反差豆乳浪（暖焦麦陶土底防白配白）",
+      "prompt": "Commercial 1000fps macro slow-motion beverage cinematography, 9:16 vertical. Warm muted roasted wheat-terracotta matte studio backdrop (#9C6B3B) with crisp 45-degree morning side rim light for strong contrast, clean uncluttered top 26% reserved for typography. A massive, glossy rich warm-ivory freshly stone-ground soy milk wave surges smoothly upward from a continuous bottom milk base under real gravity, curling gracefully across 70% of the frame with lush velvety ribbons, micro-foam sheen, and delicate warm soy milk droplets. STRICTLY NOT white-on-white, ZERO cups, ZERO bowls, ZERO hands, ZERO plastic look, no text, no watermarks. Pure close-up dry ASMR foley ONLY: rich silky warm soy milk wave surge and soft creamy droplets, strictly NO background music, NO piano, NO voices."
+    },
+    {
+      "id": "clip3_s5_steamed_baozi_i2v",
+      "scene": "S5",
+      "mode": "i2v",
+      "initial_frame": "assets/raw/s5_baozi_firstframe.jpg",
+      "aspect": "9:16",
+      "model": "omni_1_2_flash",
+      "duration": 5,
+      "count": 1,
+      "textureClass": "固态传统中式面点（i2v首帧锁定十八褶鲜肉包造型）",
+      "prompt": "Commercial high-frame-rate macro food cinematography, 9:16 vertical, starting faithfully from the initial frame. Keep the authentic snowy-white hand-pleated 18-fold Chinese steamed pork baozi completely intact and undistorted on its natural woven bamboo steamer mat against the deep dark warm backdrop, keeping the top 26% uncluttered for typography. Thick, soft, luminous wisps of fragrant hot morning steam rise gracefully upward and curl around the plump pillowy steamed bun under warm 45-degree golden dawn backlight while a gentle subtle camera push-in highlights the soft bouncy bun pleats and glistening savory warmth. ZERO hands, ZERO chopsticks, ZERO warping, ZERO morphing into bread or croissants, no text, no watermarks. Pure close-up dry ASMR foley ONLY: gentle warm bamboo steamer hiss and soft rising steam breath, strictly NO background music, NO piano, NO voices."
+    },
+    {
+      "id": "clip4_s6a_soymilk_swirl",
+      "scene": "S6A_upper",
+      "mode": "t2v",
+      "aspect": "16:9",
+      "model": "omni_1_2_flash",
+      "duration": 5,
+      "count": 1,
+      "textureClass": "丝滑豆乳涌浪（石磨浓豆浆满画幅滚动）",
+      "prompt": "Commercial 1000fps macro slow-motion warm beverage fluid background shot, 16:9 horizontal widescreen. Rich creamy golden-ivory stone-ground warm soy milk swirling luxuriously edge-to-edge in lush silky rolling waves with delicate velvety crema ripples and soft golden dawn specular highlights catching the glossy liquid surface. Single smooth continuous rolling fluid motion, full bleed with ZERO black bars. ZERO cups, ZERO bowls, ZERO hands, no text, no watermarks. Pure close-up dry ASMR foley ONLY: rich silky warm soy milk smooth pour and gentle creamy swirl, strictly NO background music, NO piano, NO voices."
+    },
+    {
+      "id": "clip5_s6b_crispy_youtiao_i2v",
+      "scene": "S6B_upper",
+      "mode": "i2v",
+      "initial_frame": "assets/raw/s6b_youtiao_firstframe.jpg",
+      "aspect": "16:9",
+      "model": "omni_1_2_flash",
+      "duration": 5,
+      "count": 1,
+      "textureClass": "固态酥脆油炸面点（i2v首帧锁定正宗双股黄金大油条）",
+      "prompt": "Commercial macro food cinematography, 16:9 horizontal widescreen, starting faithfully from the initial frame. Keep the authentic golden-brown blistered twin-strand Chinese fried dough sticks (youtiao) completely sharp and true to shape while warm shimmering golden oil micro-bubbles gently sizzle and glisten along the crispy blistered crust, with delicate wisps of hot appetizing steam rising slowly in warm golden morning light and a slow smooth horizontal macro glide across the crunchy golden texture. Full bleed edge-to-edge, ZERO hands, ZERO tongs, ZERO morphing, no text, no watermarks. Pure close-up dry ASMR foley ONLY: crisp delicate golden fried dough sizzling crackle and crunchy crust pop, strictly NO background music, NO piano, NO voices."
+    }
+  ]
+}

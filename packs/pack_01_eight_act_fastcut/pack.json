@@ -1,0 +1,36 @@
+{
+  "id": "pack_01_eight_act_fastcut",
+  "version": "1.0.0",
+  "name": "8幕商业快剪（22s · 9:16 · 50fps · 120 BPM）",
+  "fps": 50,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSec": 22.0,
+  "totalFrames": 1100,
+  "bpm": 120,
+  "grid9SampleTimesSec": [0.9, 3.0, 4.9, 7.1, 9.1, 11.0, 13.0, 16.0, 19.2],
+  "scenes": [
+    {"id": "S1", "name": "悬念钩子", "fromFrame": 0, "durationFrames": 100, "source": "static_code", "textPolicy": "no_chinese_headline"},
+    {"id": "S2", "name": "破框展示", "fromFrame": 100, "durationFrames": 100, "source": "static_code"},
+    {"id": "S3", "name": "原料轰炸 1", "fromFrame": 200, "durationFrames": 100, "source": "omni_clip_1", "aspect": "9:16", "topSafeZonePct": 26},
+    {"id": "S4", "name": "原料轰炸 2", "fromFrame": 300, "durationFrames": 100, "source": "omni_clip_2", "aspect": "9:16", "topSafeZonePct": 26},
+    {"id": "S5", "name": "原料轰炸 3", "fromFrame": 400, "durationFrames": 100, "source": "omni_clip_3", "aspect": "9:16", "topSafeZonePct": 26},
+    {"id": "S6A", "name": "换杯舞台 A", "fromFrame": 500, "durationFrames": 100, "source": "omni_clip_4_plus_table", "aspect": "16:9"},
+    {"id": "S6B", "name": "换杯舞台 B", "fromFrame": 600, "durationFrames": 100, "source": "omni_clip_5_plus_table", "aspect": "16:9"},
+    {"id": "S7", "name": "记忆高潮（三栏反向滚动+半品拼合+甩屏）", "fromFrame": 700, "durationFrames": 150, "source": "static_code"},
+    {"id": "S8", "name": "定版 KV（双品居中 5 秒收尾）", "fromFrame": 850, "durationFrames": 250, "source": "static_code"}
+  ],
+  "requiredStaticAssets": [
+    "sku1Cutout (transparent PNG, blue-screen keyed)",
+    "sku2Cutout (transparent PNG, blue-screen keyed)",
+    "tableTopdown (1:1 strict 90-degree flat-lay, single ingredient ~20% width)",
+    "splitHeroCutout (transparent PNG for S7 half-product x half-ingredient join)"
+  ],
+  "requiredDynamicClips": [
+    {"slot": "s3", "aspect": "9:16", "defaultModel": "omni_1_2_flash", "durationSec": 5, "cutWindowSec": 2.0},
+    {"slot": "s4", "aspect": "9:16", "defaultModel": "omni_1_2_flash", "durationSec": 5, "cutWindowSec": 2.0},
+    {"slot": "s5", "aspect": "9:16", "defaultModel": "omni_1_2_flash", "durationSec": 5, "cutWindowSec": 2.0},
+    {"slot": "s6a", "aspect": "16:9", "defaultModel": "omni_1_2_flash", "durationSec": 5, "cutWindowSec": 2.0},
+    {"slot": "s6b", "aspect": "16:9", "defaultModel": "omni_1_2_flash", "durationSec": 5, "cutWindowSec": 2.0}
+  ]
+}
